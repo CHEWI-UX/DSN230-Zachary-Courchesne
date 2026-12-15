@@ -1,5 +1,7 @@
 # Module 3 — Big Brother
 
+lien du projet: https://github.com/EaglesView/dsn230-final.git
+
 ## 1. Idéation, coordination d'équipe et cadrage du concept
 
 Ma contribution a été dans l'idéation et la coordination de l'équipe. J'ai des coéquipiers qui ont de très bonnes idées, mais qui vont dans tous les sens, par exemple : « On va mettre un trou dans l'œil et quand quelqu'un met son doigt dans le trou, il y a un système d'eau qui fait pleuvoir des gouttes pour montrer que l'œil pleure. » Mon travail était de formuler un but et une explication qui réunissent toutes ces idées ensemble, ainsi que de veiller à ce que tous les membres de l'équipe travaillent sur des éléments concrets, comme tisser l'*e-textile* ou trouver un modèle 3D de l'œil.
